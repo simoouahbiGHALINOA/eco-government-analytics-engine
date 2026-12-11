@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-government-analytics-engine",
+  "iv": "XS9V45XD7sY_p6Rz",
+  "authTag": "VU5pOh5cxY1JZyNBWTK3dA",
+  "ciphertext": "1O7zpwnW9-3RpBsHfCFzUbqnEQvWF2UMKA8VT1XM1YPgBjJJeZBVvSo2fsjEn0rvuXNvYjK1CZTeHS-9GdmKn8w_ze3KYxZ5NcW8OZfOSxhLleZb6q2f9NKvdn5ZPPOT0OkIXv5vhV2jguFbiV1JMUF1pS6tdADEv-87z-EDqKZos3p21Pre7FSN4J4GccfX69I5cVjWEII2jZYyTsdM2mH3-ZZaHdqYJtHXubvRXJEzZpkCMPOqRTBEWB7dSA86mS3tyL4C7HQUNYUk5dVc8F8Y78BjNRZMafCBFJx7cz_z1tcimgSQpWeXXK0ec4Q31TfWK11lqbkNN1IHilwYydLPUp1pQMRoafkwfnfO4vlUaQPmB-MxkAsM6aTOf7s5ISxbT7BJw3EmUew11rae0nY7aCwdCAEMIIbGrGy8vlc3o-nCwKzhBnvlu6Blsk3XAxx1NcPwGUb01wdLZyTxXjxPbGB2Mt3td_bWVf8kTzf5Z4yhXQrSzHLMk20po74qgxYdas_Wj25MkLg1giSeF2rnmPaTMtdWSgfXPla8Gh6knznwOItd6uhEuq2xSot6eXtAdn_4FqbCSJTz7KB5-A9iks1WO-lBDQXEFTYCOR_LuwKG_a4uB_FnwYBRkJmkntsn0sXV-efxv8FqHJibjGgbQej1uVWHUA-K8MP_u1LzQGfrQKN7VMqwn4kmJBM467mTAei3mQ6RUm8RuUqS5iQLDHB42itG5_yqytkHOY0qb0wUTtwrtA9Klq6z9b_AsIrFfCFcqRVDbToMN0BMrvSt8Q",
+  "encryptedAt": "2026-12-11T07:45:00.332Z"
+}
